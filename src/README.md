@@ -1,17 +1,32 @@
 # Player de Vídeo com Playlist (TypeScript + POO)
 
-Este projeto é um **player de vídeo em TypeScript**, usando conceitos de Programação Orientada a Objetos (POO).
+## Descrição do Projeto
+Este projeto implementa um player de vídeo usando **TypeScript** e **POO** (Programação Orientada a Objetos).  
+O player suporta:
+
+- Vídeos normais e anúncios (`AdVideo`)
+- Playlist com navegação (próximo, anterior)
+- Shuffle e loop
+- Histórico de reprodução
+- Exibição de informações de cada vídeo (`info()`)
+
+### Pilares de POO aplicados
+
+- **Abstração:** classes `Video`, `Playlist`, `Player`, interfaces `Playable` e `Describable`.
+- **Encapsulamento:** atributos privados/protegidos (`currentTime`, `_views`, etc.) e getters/setters.
+- **Herança:** `AdVideo` estende `Video`.
+- **Polimorfismo:** métodos `play()` e `info()` sobrescritos em subclasses com comportamento diferente.
+
+---
 
 ## Estrutura do Projeto
+ 
 
-- `Video.ts`: classe base para vídeos normais.
-- `AdVideo.ts`: subclasse de `Video` para anúncios.
-- `Playlist.ts`: gerencia vídeos e índices.
-- `Player.ts`: toca vídeos, controla loop, shuffle e histórico.
-- `main.ts`: simula o uso do player.
+ ### como rodar
 
-## Como Executar
 
-1. Instale Node.js e TypeScript:
-```bash
-npm install -g typescript ts-node
+npm init -y
+npm install typescript --save-dev
+npx tsc --init
+npx tsc
+npm start
